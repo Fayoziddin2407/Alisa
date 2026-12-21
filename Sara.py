@@ -43,7 +43,7 @@ except Exception:
 
 # ======================= SOZLAMALAR (xohlaganingizcha o'zgartiring) =======================
 ISM = "Sara"                      # yordamchining ismi
-OVOZ = "uz-UZ-MadinaNeural"         # erkak ovozi uchun: "uz-UZ-SardorNeural"
+OVOZ = "uz-UZ-SardorNeural"         # erkak ovozi uchun: "uz-UZ-SardorNeural"
 TEZLIK = "+5%"
 INGICHKALIK = "+8Hz"
 
